@@ -33,19 +33,33 @@
 
 <div class="get">
   <a class="button big" href="https://apps.apple.com/us/app/catakig-x/id6828658053">Download on the Mac App Store</a>
-  <!-- LAUNCH-PRICE:BEGIN  Launch price ends December 9, 2026. The script hides it after that date; delete this block (and the script below) whenever convenient. -->
-  <p class="price" id="launch-price"><strong>Launch price $4.99</strong> until December 9, 2026 (regularly $7.99).</p>
+  <p class="price">Regular price <strong>$7.99</strong>, with an optional <a href="#pro">Catakig X Pro</a> upgrade for $4.99 inside the app.</p>
+  <!-- LAUNCH-PRICE:BEGIN  Launch price ends December 9, 2026. The script hides this line after that date; delete this block (and the script) whenever convenient. -->
+  <p class="price" id="launch-price"><strong>Launch price $4.99</strong> until December 9, 2026.</p>
   <script>
     if (new Date() >= new Date("2026-12-10T00:00:00-08:00")) document.getElementById("launch-price").hidden = true;
   </script>
   <!-- LAUNCH-PRICE:END -->
 </div>
 
-<div class="note">
-  <p style="margin:0"><strong>Catakig X 3.1 is in public beta,</strong> with disk playlists. Try it early through Apple's TestFlight: <a href="https://testflight.apple.com/join/8djfXmVK">join the beta</a>, or see <a href="beta.html">Beta Testing</a> for how it works and how to send feedback.</p>
-</div>
+<p>Catakig X emulates the Apple II family of personal computers (the original <span class="nw">Apple ][</span>, the <span class="nw">][+</span>, the <span class="nw">//e</span> and the <span class="nw">//c</span>) on Macs running macOS 14 or later, natively on Apple silicon and Intel. It is a modern revival of Catakig, rebuilt for today's Macs with Metal video and display filters, stereo sound with Mockingboard C music and speech, a mouse card (Catakig's own, or Apple's AppleMouse II card with its own ROMs), a No-Slot Clock that keeps ProDOS on the right date and time (or a ThunderClock-compatible clock card in slot 5), game controller support, printing to PDF, saved machine states, the sounds of a real Disk II, and disks (including WOZ, ZIP and GZ files) written back in their original format. And thanks to Catakig firmware, its own original replacement for Apple's ROM, the <span class="nw">][+</span> and <span class="nw">//e</span> run right out of the box, with a built-in demonstration disk to try them on.</p>
 
-<p>Catakig X emulates the Apple II family of personal computers (the original <span class="nw">Apple ][</span>, the <span class="nw">][+</span>, the <span class="nw">//e</span> and the <span class="nw">//c</span>) on Macs running macOS 14 or later, natively on Apple silicon and Intel. It is a modern revival of Catakig, rebuilt for today's Macs with Metal video and display filters, stereo sound with Mockingboard C music and speech, a mouse card (Catakig's own, or Apple's AppleMouse II card with its own ROMs) and a ThunderClock-compatible clock card, game controller support, printing to PDF, saved machine states, the sounds of a real Disk II, and disks (including WOZ, ZIP and GZ files) written back in their original format. And thanks to Catakig firmware, its own original replacement for Apple's ROM, the <span class="nw">][+</span> and <span class="nw">//e</span> run right out of the box, with a built-in demonstration disk to try them on.</p>
+<h2 id="pro">Catakig X Pro</h2>
+<p>Everything above is included when you buy Catakig X. <b>Catakig X Pro</b>, new in version 3.2, is an optional one-time in-app purchase ($4.99) for people who want more. Choose <b>Catakig X › Catakig X Pro…</b> to buy it, or to restore a purchase made on another Mac. It adds:</p>
+<ul>
+  <li><b>Disk Library:</b> gathers the disk images in your folders, with covers, multi-disk sets, tags, categories and search. Boot any of them in one click.</li>
+  <li><b>Disk Browser:</b> look inside DOS 3.3, ProDOS and Pascal disks, copy files to and from your Mac, preview them, and save pictures as PNG.</li>
+  <li><b>Pictures from your photos:</b> turn Mac pictures into Apple II Hi-Res and Double Hi-Res pictures.</li>
+  <li><b>Disk playlists:</b> give a drive all the disks of a program at once, and Eject puts in the next one.</li>
+  <li><b>Hard drives:</b> two bootable ProDOS hard drives of up to 32 MB.</li>
+  <li><b>Record Movie:</b> save gameplay, picture and sound, as a QuickTime movie.</li>
+  <li><b>New blank disks:</b> DOS 3.3 and ProDOS floppies and ProDOS hard drives.</li>
+  <li><b>Full Speed While Disks Load,</b> then back to the speed you chose.</li>
+  <li><b>Disk setups:</b> each program's model, speed and controls, remembered.</li>
+  <li><b>Bit-level WOZ reading,</b> as a real Disk II reads a disk, so more copy-protected originals start up.</li>
+  <li><b>Stick dead zone:</b> a setting that stops a worn game controller from drifting.</li>
+</ul>
+<p>The <a href="Catakig-X-User-Guide.pdf">User Guide</a> covers every Pro feature.</p>
 
 <div class="cards">
   <div class="card">
@@ -55,7 +69,7 @@
   </div>
   <div class="card">
     <h3>User Guide</h3>
-    <p>Everything about setting up, disks, keyboard, joysticks, display, printing and more.</p>
+    <p>Everything about setting up, disks, keyboard, joysticks, display, printing, the Pro features and more.</p>
     <a class="button" href="Catakig-X-User-Guide.pdf">Download PDF</a>
   </div>
   <div class="card">
@@ -222,6 +236,18 @@ a DSK file can hold either sector ordering, and Catakig has to guess which.</p>
 </div>
 </details>
 <details>
+<summary>A copy-protected WOZ disk beeps, reboots, or hangs while it loads.</summary>
+<div class="answer">
+<p>Some original disks check for patterns that only exist between the bytes on the
+disk, such as extra bits or a timing that a copier can’t reproduce. Brøderbund’s
+Wings of Fury is one. A WOZ image keeps those patterns, but Catakig X reads WOZ disks
+as plain bytes unless you have <b>Catakig X Pro</b>, which reads them bit by bit as
+the disk turns, the way the Disk II does, so the check passes. Choose <b>Catakig X
+Pro…</b> in the Catakig X menu to buy it. DSK, PO and NIB images can’t hold these
+patterns, so for them, look for a cracked copy of the game instead.</p>
+</div>
+</details>
+<details>
 <summary>The disk’s name is yellow, and I can’t save anything to it.</summary>
 <div class="answer">
 <p>Yellow means write-protected, and green means writeable. Catakig decides
@@ -269,11 +295,232 @@ in the Peripherals menu do).</p>
 </div>
 </details>
 <details>
+<summary>How do I play a game that comes on several disks?</summary>
+<div class="answer">
+<p>Give the drive all of the game’s disks at once: drop them together on the
+drive’s name box (or on the screen for Drive 1), or select them together in the
+Load Disk Drive dialog. That makes a playlist for the drive, in name order, and
+the first disk goes in. When the game asks for the next disk, click the drive’s
+eject button: the next disk goes in, and after the last one comes the first
+again. The name box shows which disk is in (“2/4”), and hovering over it lists
+them all. Option-click the eject button to empty the drive and end the playlist.
+A zip file holding several disks offers Load All, which does the same.
+Playlists are part of Catakig X Pro, a one-time purchase: choose Catakig X
+Pro… in the Catakig X menu to buy it, or to restore a purchase made on another
+Mac.</p>
+</div>
+</details>
+<details>
+<summary>Loading takes forever. Can the disks go faster?</summary>
+<div class="answer">
+<p>Choose Control › Full Speed While Disks Load (a Catakig X Pro feature).
+Once a drive’s motor has run for a second, or a hard drive has been busy for
+a second, the Apple II runs as fast as your Mac allows, and the moment the
+disks stop it goes back to the speed you chose. The speed light shows a lightning bolt while it races.
+The game itself isn’t sped up, and copy-protected disks still load, since the
+Apple II’s own timing doesn’t change.</p>
+</div>
+</details>
+<details>
+<summary>A game runs too fast with Full Speed While Disks Load on.</summary>
+<div class="answer">
+<p>A few programs keep the drive motor running while you play, so the Apple II
+keeps racing. Turn off Control › Full Speed While Disks Load for that game, or
+save a disk setup for it with the setting off (see below).</p>
+</div>
+</details>
+<details>
+<summary>Can Catakig remember the right Apple II and settings for each game?</summary>
+<div class="answer">
+<p>Yes, with disk setups (a Catakig X Pro feature). Put the game’s disk in
+Drive 1, set up the model, cards, speed, joystick and display the way it
+likes, and choose Peripherals › Save Setup for This Disk…. Whenever that disk
+goes into Drive 1 again, the speed and settings come back, and if the Apple II
+is a different model or has different cards, Catakig offers to start a new
+one built the saved way. The disk is recognized by its contents, so renaming
+or moving the file doesn’t matter. Peripherals › Forget Setup for This Disk…
+removes it.</p>
+</div>
+</details>
+<details>
+<summary>My joystick (or display, or speed) changed when I put a disk in.</summary>
+<div class="answer">
+<p>That disk has a saved setup, which brings back the settings it was saved
+with. Change them back as usual, then either save the setup again with
+Peripherals › Save Setup for This Disk…, or remove it with Forget Setup for
+This Disk….</p>
+</div>
+</details>
+<details>
+<summary>How do I get a blank disk to save my programs or games on?</summary>
+<div class="answer">
+<p>Choose File › New Blank Disk… (a Catakig X Pro feature). It makes an empty
+140K DOS 3.3 disk, ProDOS volume, or unformatted disk for the Apple II to
+format itself, or an empty ProDOS hard drive of 5 to 32 MB, and can put it
+straight into an empty drive. The formatted
+kinds hold no operating system, so boot DOS 3.3 or ProDOS from another disk
+first, or use DOS 3.3’s INIT on an unformatted disk to make a bootable one.</p>
+</div>
+</details>
+<details>
+<summary>How do I use a hard drive image (.hdv, .po, .2mg)?</summary>
+<div class="answer">
+<p>Hard drives need the hard drive card, a Catakig X Pro feature. Check “Hard
+drive card in slot 4” in the New Apple II dialog, then use Load Hard Drive 1…
+or 2… in the Peripherals menu. Images up to 32 MB in ProDOS order work: HDV
+files, large PO files, and ProDOS-order 2IMG files. Changes are written to the
+image file as they happen.</p>
+</div>
+</details>
+<details>
+<summary>The “Hard drive card in slot 4” checkbox is dimmed, or Extra RAM is.</summary>
+<div class="answer">
+<p>The //c has no slots, so it can’t have the card. On the other models the hard
+drive card takes slot 4 and the extra RAM card moves to slot 5. If the Clock
+pop-up menu says “Clock card in slot 5”, slot 5 is taken too, so checking the
+hard drive card sets Extra RAM to None and dims it. Choose No-Slot Clock to
+have both.</p>
+</div>
+</details>
+<details>
+<summary>The Apple II won’t start up from my hard drive.</summary>
+<div class="answer">
+<p>It starts up from Hard Drive 1 only when floppy Drive 1 is empty; with a
+floppy in Drive 1, the floppy comes first. Eject the floppy and choose Reboot
+in the Control menu. The image also needs ProDOS (or another operating system)
+installed on it: a new blank hard drive just says “This disk has no operating
+system.”
+Start up from a ProDOS floppy and copy its system files across first.</p>
+</div>
+</details>
+<details>
 <summary>Can I see what’s on a disk image without loading it?</summary>
 <div class="answer">
 <p>Yes, in the Finder. Select a disk image and press the space bar: Quick Look
 shows the disk’s catalog, for DOS 3.3, ProDOS, and Apple Pascal disks. Disk
 icons in the Finder show the catalog too, on a little green screen.</p>
+</div>
+</details>
+<details>
+<summary>How do I copy files from a disk image to my Mac?</summary>
+<div class="answer">
+<p>Choose File › Browse Disk… (a Catakig X Pro feature) and pick the disk
+image. Drag files from its window to the Finder, or click Export…. With
+“Mac files” chosen at the bottom of the window, text files and BASIC
+programs come out as plain text; “Exact copies” keeps every byte and puts the
+file type in the name (HELLO#FC0801). The space bar previews a file as text,
+hex, 65C02 code, or a Hi-Res picture. It works with DOS 3.3, ProDOS and
+Apple Pascal disks; a disk in a format of its own, as many games use, shows no
+files.</p>
+</div>
+</details>
+<details>
+<summary>How do I copy files from my Mac onto a disk image?</summary>
+<div class="answer">
+<p>Open the disk with File › Browse Disk… and drag the files into its window, or
+use Add Files… in its action menu (the gear button). It works on DOS 3.3 and
+ProDOS disks in .dsk, .do, .po, .2mg and .hdv images. If the window says
+“Read-only”, it says why: a nibble, WOZ or compressed image, a disk that is in an
+Apple II’s drive (eject it first), or a disk whose catalog has a problem.
+Before a disk is first changed, a copy of it goes to the Disk Backups folder
+(Show Disk Backups, in the action menu).</p>
+</div>
+</details>
+<details>
+<summary>How do I make a ProDOS disk that starts up?</summary>
+<div class="answer">
+<p>Make a new ProDOS disk (File › New Blank Disk…, or New Disk… in the Disk
+Browser), then copy PRODOS and BASIC.SYSTEM onto it from a ProDOS disk of your
+own with the Disk Browser. New ProDOS disks hold Catakig X’s own start-up
+loader, which finds PRODOS and starts it. Without PRODOS, starting up from the
+disk just says that PRODOS is missing.</p>
+</div>
+</details>
+<details>
+<summary>Some files in the Disk Browser are gray and won’t drag.</summary>
+<div class="answer">
+<p>Those files couldn’t be read: part of the disk is damaged, or
+copy-protected. Their size shows as “—”. Everything else on the disk can still
+be copied.</p>
+</div>
+</details>
+<details>
+<summary>How do I show a PNG or photo on the Apple II?</summary>
+<div class="answer">
+<p>In the Disk Browser, choose Add Pictures as Apple II Pictures… from the
+action menu, or drag the pictures into the window and click Convert. For the
+easiest result, set Save as to “Compressed picture that shows itself”: then
+BRUN NAME.SHOW in BASIC shows the picture until you press a key. Uncompressed
+pictures are .A2FC (Double Hi-Res) files for Apple II picture viewers, or .HGR
+(Hi-Res) files you can show with HGR then BLOAD. Fill the screen crops the
+edges; Fit the whole picture adds black borders. An Apple II has few colors,
+so photos come out speckled by dithering: turn Dither off for drawings with
+flat colors, and press the space bar on the new file to check the result.</p>
+</div>
+</details>
+<details>
+<summary>Can other Apple II programs read a .SHOW picture?</summary>
+<div class="answer">
+<p>Only by running it (BRUN): it is a compressed picture with its own viewer.
+To get a plain picture other programs can read, select the .SHOW file in the
+Disk Browser and choose Make Plain Pictures from .SHOW Files from the action
+menu. The uncompressed .A2FC or .HGR file appears next to it.</p>
+</div>
+</details>
+<details>
+<summary>My black-and-white picture shows colored stripes.</summary>
+<div class="answer">
+<p>Black-and-white Double Hi-Res uses single dots, which a color screen turns
+into color fringes, as a real Apple II on a color monitor does. Choose
+Monochrome/Color in the Window menu to see it in monochrome.</p>
+</div>
+</details>
+<details>
+<summary>Does the Disk Library move or copy my disk images?</summary>
+<div class="answer">
+<p>No. It remembers the folders you add and reads what is on each disk, and
+your files stay where they are. Its index and covers are kept in Catakig X’s
+own Application Support folder. Removing a folder from the library (the minus
+button) only makes the library forget it.</p>
+</div>
+</details>
+<details>
+<summary>A disk is missing from the Disk Library.</summary>
+<div class="answer">
+<p>Click Rescan (Command-R). The library lists only the kinds of image Catakig
+X can load (.dsk, .do, .po, .nib, .2mg, .hdv, .woz and DiskCopy, also inside
+.zip and .gz), up to 64 MB, and skips hidden files. A disk whose file was moved
+out of the library’s folders shows under Not Found for 30 days. A folder with
+a warning sign can’t be reached (an unplugged drive, or it was moved):
+right-click it and choose Find Folder….</p>
+</div>
+</details>
+<details>
+<summary>Two disks of a game didn’t become a set, or two games did.</summary>
+<div class="answer">
+<p>Sets come from file names like “Disk 1”, “Side B” or “s2” in the same
+folder. Select the disks and choose Make Set… from the right-click menu, or
+Remove from Set to split them.</p>
+</div>
+</details>
+<details>
+<summary>A disk’s cover is its catalog, or the wrong picture.</summary>
+<div class="answer">
+<p>Copy-protected disks and ones that wait at a text screen don’t give a
+picture when Catakig X boots them in the background. Boot the disk from the
+library and play for 20 seconds, or choose View › Use Screen as Disk Cover
+when the screen looks right, or drop any picture on the cover in the details
+pane.</p>
+</div>
+</details>
+<details>
+<summary>A disk is in the wrong category, or has none.</summary>
+<div class="answer">
+<p>Right-click it and choose a category from the Category submenu. Without
+Apple Intelligence (macOS 26), categories come only from folder and file
+names, so many disks have none; sorting your collection into folders like
+“Adventure” or “Education” helps. With it, new disks are looked at in the
+background after each scan, and the status line says so while it works.</p>
 </div>
 </details>
 <details>
@@ -375,6 +622,16 @@ controller</b>, the controller’s left stick drives it.</p>
 </div>
 </details>
 <details>
+<summary>The joystick drifts when I’m not touching my game controller.</summary>
+<div class="answer">
+<p>The controller’s stick doesn’t quite come back to center, which happens as
+sticks wear. Raise the <b>Stick dead zone</b> slider in Catakig’s Preferences
+until the drift stops: the stick then counts as centered anywhere within that
+distance of center. Stick dead zone is part of Catakig X Pro (without Pro it
+stays at 10%).</p>
+</div>
+</details>
+<details>
 <summary>Some letters won’t type (Q, W, E, A, S, D, Z, X, C).</summary>
 <div class="answer">
 <p>With <b>Letter keys</b> chosen in Preferences, those keys drive the
@@ -431,35 +688,42 @@ good when the program turns the mouse off.</p>
 </div>
 </details>
 </div>
-<h3 class="faq-group" id="faq-the-clock-card">The Clock Card</h3>
+<h3 class="faq-group" id="faq-the-clock">The Clock</h3>
 <div class="faq">
 <details>
 <summary>ProDOS doesn’t know the date.</summary>
 <div class="answer">
-<p>The Apple II needs the clock card for that, and it’s installed when an Apple
-II is created: check <b>Clock card in slot 5</b> in the New Apple II dialog. The
-card works like a ThunderClock Plus, which ProDOS and most clock-aware programs
-find by themselves, and it keeps your Mac’s local date and time. The //c has no
-slots, so it can’t have one.</p>
+<p>New Apple IIs get a No-Slot Clock, a clock chip under the ROM that takes no
+slot. Programs that know it find it themselves, but ProDOS needs a driver: copy
+NSCLOCK.SYSTEM from the demo disk (Help &gt; Open Demo Disk) onto the ProDOS
+startup disk, ahead of BASIC.SYSTEM in its list of files, with a utility such
+as CiderPress II. It installs the clock and then starts BASIC.SYSTEM. Or make the Apple II with <b>Clock card in slot 5</b> in
+the Clock pop-up menu of the New Apple II dialog: that card works like a
+ThunderClock Plus, which ProDOS finds by itself. Either clock keeps your Mac’s
+local date and time. An Apple II saved before version 3.2 keeps the clock card
+it had.</p>
 </div>
 </details>
 <details>
-<summary>The “Clock card in slot 5” checkbox is dimmed.</summary>
+<summary>“Clock card in slot 5” is dimmed in the Clock menu.</summary>
 <div class="answer">
-<p>Either the model is a //c, or the clock card’s firmware (catakig-clock.rom)
-isn’t installed. It normally comes built in; if it’s missing, import it with
+<p>Either the model is a //c, which has no slots (the No-Slot Clock works on it),
+or the clock card’s firmware (catakig-clock.rom) isn’t installed. It normally
+comes built in; if it’s missing, import it with
 <b>Import ROMs…</b>.</p>
 </div>
 </details>
 <details>
 <summary>How do I read the time from BASIC?</summary>
 <div class="answer">
-<p>The ThunderClock way: <code>PR#5</code> and <code>IN#5</code>, then
-<code>INPUT</code> a string. Send <code>%</code> first for a 12-hour time
-(“TUE MAY 12 4:32:55 PM”), <code>&amp;</code> for a 24-hour time, or
-<code>#</code> for just the numbers. Then <code>PR#0</code> and <code>IN#0</code>
-to get the screen and keyboard back. A program that sets the clock changes only
-the Apple II’s time, never the Mac’s.</p>
+<p>With the clock card, the ThunderClock way: <code>PR#5</code> and
+<code>IN#5</code>, then <code>INPUT</code> a string. Send <code>%</code> first
+for a 12-hour time (“TUE MAY 12 4:32:55 PM”), <code>&amp;</code> for a 24-hour
+time, or <code>#</code> for just the numbers. Then <code>PR#0</code> and
+<code>IN#0</code> to get the screen and keyboard back. The No-Slot Clock is
+read with a short machine language routine instead: the demonstration disk’s
+Clock program has one, and LIST shows how it’s used. A program that sets either
+clock changes only the Apple II’s time, never the Mac’s.</p>
 </div>
 </details>
 <details>
@@ -508,7 +772,8 @@ instead. It carries on from the same spot when you come back.</p>
 <b>Mockingboard in slot 2</b> checkbox in the New Apple II dialog needs to be
 checked then. The //c has no slots, so it can’t have one. Most Mockingboard
 software searches the slots and will find it in slot 2, but a few programs look
-only in slot 4, where Catakig has a memory card, and those won’t find it. The
+only in slot 4, where Catakig has a memory card or the hard drive card, and those
+won’t find it. The
 speech chip is an approximation: robotic, as it was on the real card, but not
 exactly the same robot.</p>
 </div>
@@ -567,7 +832,7 @@ helps too.</p>
 </div>
 </details>
 </div>
-<h3 class="faq-group" id="faq-saving-printing-and-screen-images">Saving, Printing &amp; Screen Images</h3>
+<h3 class="faq-group" id="faq-saving-printing-screen-images-and-movies">Saving, Printing, Screen Images &amp; Movies</h3>
 <div class="faq">
 <details>
 <summary>“This Apple II state was saved with a different ROM.”</summary>
@@ -599,6 +864,15 @@ starts it afresh.</p>
 in macOS 13. For text, save the session as PDF (text only) instead. To keep an
 Epson printout’s graphics, convert the PostScript file to PDF with a tool such
 as ps2pdf from the free Ghostscript package.</p>
+</div>
+</details>
+<details>
+<summary>How do I record a movie of a game?</summary>
+<div class="answer">
+<p>Choose File › Record Movie… (Shift-Command-R, a Catakig X Pro feature), and
+the same command again, now Stop Recording Movie, to finish. The movie is a
+QuickTime file with the screen and sound. Time spent halted, or with another
+application in front, is left out.</p>
 </div>
 </details>
 <details>
@@ -679,6 +953,9 @@ wherever you keep them, are not touched.</p>
 <tr><td class="key">F2</td><td>Load Disk Drive 2</td></tr>
 <tr><td class="key">Drop on screen</td><td>Load into Drive 1 (hold Option for Drive 2)</td></tr>
 <tr><td class="key">Click a drive’s name</td><td>Load a disk into that drive</td></tr>
+<tr><td class="key">Drop several disks</td><td>Make a playlist for that drive (multi-disk games)</td></tr>
+<tr><td class="key">Eject button</td><td>Take the disk out, or put in the playlist’s next disk</td></tr>
+<tr><td class="key">Option-Eject</td><td>Empty the drive and end its playlist</td></tr>
 </table>
 
 <h3 class="faq-group">Printer</h3>
@@ -692,17 +969,45 @@ wherever you keep them, are not touched.</p>
 <tr><td class="key">Shift-Command-F</td><td>Enter/Exit Full Screen (Control-F9 also works)</td></tr>
 <tr><td class="key">Shift-Control-Z</td><td>Show Toolbar: slide up the drives and buttons in full screen</td></tr>
 <tr><td class="key">Command-M</td><td>Minimize</td></tr>
+<tr><td class="key">Shift-Command-L</td><td>Disk Library (Catakig X Pro)</td></tr>
+<tr><td class="key">Shift-Command-C</td><td>Use Screen as Disk Cover: the screen becomes the Disk Library cover of the disk being played (Catakig X Pro)</td></tr>
 </table>
 
 <h3 class="faq-group">File</h3>
 <table class="keys">
 <tr><td class="key">Command-N</td><td>New Apple II…</td></tr>
+<tr><td class="key">Shift-Command-N</td><td>New Blank Disk… (Catakig X Pro)</td></tr>
+<tr><td class="key">Shift-Command-B</td><td>Browse Disk… (Catakig X Pro)</td></tr>
 <tr><td class="key">Command-O</td><td>Open Machine State…</td></tr>
 <tr><td class="key">Command-S</td><td>Save Machine State</td></tr>
 <tr><td class="key">Shift-Command-S</td><td>Save Machine State As…</td></tr>
+<tr><td class="key">Shift-Command-R</td><td>Record Movie… / Stop Recording Movie (Catakig X Pro)</td></tr>
 <tr><td class="key">Option-Command-W</td><td>Close</td></tr>
 <tr><td class="key">Command-C</td><td>Copy Screen Text</td></tr>
 <tr><td class="key">Command-V</td><td>Paste Text</td></tr>
+</table>
+
+<h3 class="faq-group">Disk Browser</h3>
+<table class="keys">
+<tr><td class="key">Space bar</td><td>Show or hide the preview of the selected file</td></tr>
+<tr><td class="key">Double-click</td><td>Preview a file, or open or close a folder</td></tr>
+<tr><td class="key">↑ ↓</td><td>Move to the next file; the preview follows</td></tr>
+<tr><td class="key">Esc</td><td>Close the preview</td></tr>
+<tr><td class="key">Drag to the Finder</td><td>Copy files or folders to the Mac</td></tr>
+<tr><td class="key">Drag from the Finder</td><td>Copy Mac files onto the disk</td></tr>
+<tr><td class="key">Return</td><td>Rename the selected file</td></tr>
+<tr><td class="key">Delete</td><td>Delete the selected files (asks first)</td></tr>
+</table>
+
+<h3 class="faq-group">Disk Library</h3>
+<table class="keys">
+<tr><td class="key">Return or double-click</td><td>Boot the selected disk (or set)</td></tr>
+<tr><td class="key">Command-B</td><td>Browse the selected disk</td></tr>
+<tr><td class="key">Space (in the file list)</td><td>Preview the selected file; Space or Escape closes it</td></tr>
+<tr><td class="key">Command-R</td><td>Look for new and changed disks</td></tr>
+<tr><td class="key">Command-F</td><td>Search disks and the files on them</td></tr>
+<tr><td class="key">Drag a cover to a drive</td><td>Put the disk in that drive</td></tr>
+<tr><td class="key">Drop a picture on the cover</td><td>Make it the disk’s cover</td></tr>
 </table>
 
 <h3 class="faq-group">Catakig X &amp; Help</h3>
