@@ -27,25 +27,29 @@
   <img src="icon.png" alt="Catakig X app icon" width="112" height="112">
   <div>
     <h1>Privacy Policy</h1>
-    <p>Effective November 10, 2026</p>
+    <p>Effective December 11, 2026</p>
   </div>
 </section>
 
-<p><strong>The short version: Catakig X does not collect, store, or share any information about you.</strong> Everything the app works with stays on your Mac.</p>
+<p><strong>The short version: Catakig X does not collect, store, or share any information about you.</strong> Everything the app works with stays on your Mac, except a live stream that you start yourself, which goes only to the streaming service you choose.</p>
 
 <h2>No data collection</h2>
 <ul>
   <li>Catakig X collects no personal data, usage data, diagnostics, or identifiers.</li>
   <li>It contains no analytics, advertising, tracking, or third-party SDKs.</li>
-  <li>It does not connect to the internet or any network service. It has no network access at all.</li>
-  <li>It has no accounts, sign-in, or in-app purchases.</li>
+  <li>It never contacts the developer or any server of its own, and it has no accounts or sign-in.</li>
+  <li>It goes online only when you start a live stream yourself (see below).</li>
+  <li>The optional Catakig X Pro in-app purchase is handled entirely by Apple's App Store. Catakig X only asks the App Store whether Pro has been bought on your Apple Account; it never sees your payment details.</li>
 </ul>
+
+<h2>Live streaming (Catakig X Pro)</h2>
+<p>If you choose <b>File › Start Streaming…</b>, Catakig X sends the Apple II's picture and sound, and nothing else, straight to the streaming server you pick (such as YouTube, Twitch, Facebook, or a server address you type in), using the stream key you enter. Nothing is sent before you start a stream or after you stop it. If you ask Catakig X to remember a stream key, it is kept in your Mac's Keychain. What happens to your stream after that is up to the service you chose, under its own privacy policy.</p>
 
 <h2>What stays on your Mac</h2>
 <p>Catakig X is a sandboxed Mac App Store app. The files it keeps for itself live only in its own sandbox folder on your Mac (<code>~/Library/Containers/com.rodneythacker.CatakigX</code>):</p>
 <ul>
   <li>ROM files you import with <b>Import ROMs…</b></li>
-  <li>Your preferences</li>
+  <li>Your preferences, Disk Library, and disk setups</li>
   <li>The automatically saved state of your last Apple II session</li>
   <li>Recovered copies of disks that couldn't be saved back in their original format</li>
   <li>A log of the error messages Catakig X has shown, and any crash or hang reports macOS gives the app, kept for bug reports</li>
@@ -53,7 +57,7 @@
 <p>Disk images, saved machine states, printouts and screen images are read from and saved to the places you choose, and are only opened when you choose them. Catakig X remembers where your disks were so it can reopen them, using standard macOS security-scoped bookmarks that also stay on your Mac. None of this is ever sent anywhere. If you choose <b>Save Bug Report…</b> in the Help menu, Catakig X saves a file holding the Apple II's state and screen, the error log, and your Mac's model and macOS version (and, if you leave that option checked, the disks in the drives) to a place you choose; it is never sent automatically, and goes to the developer only if you send it yourself. To remove it all, quit Catakig X and delete the folder above.</p>
 
 <h2>Devices and permissions</h2>
-<p>Catakig X uses Bluetooth and USB only so you can play with a game controller connected to your Mac, and printing only when you choose to print. The included Quick Look extension shows previews of disk images on your Mac and does not send them anywhere.</p>
+<p>Catakig X uses Bluetooth and USB only so you can play with a game controller connected to your Mac, and printing only when you choose to print. The included Quick Look extension shows previews of disk images on your Mac and does not send them anywhere. When the Disk Library sorts your disks into categories, it uses Apple's on-device language model, so the names of your disks never leave your Mac.</p>
 
 <h2>Apple</h2>
 <p>If you've chosen to share analytics with app developers in your Mac's settings, Apple may provide anonymous crash reports and usage statistics for Catakig X to the developer. That sharing is controlled by you and Apple, under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>, and Catakig X itself plays no part in it. Purchases and downloads are handled by the Mac App Store.</p>
